@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <div class="container">
+    <h2>User Registration</h2>
+
+    <form onsubmit="return validateRegister()">
+      <input id="user" type="text" placeholder="Username"><br><br>
+      <input id="email" type="text" placeholder="Email"><br><br>
+      <input id="pass" type="password" placeholder="Password"><br><br>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
